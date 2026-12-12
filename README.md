@@ -22,10 +22,18 @@ Este projeto realiza a análise de vendas dos últimos 90 dias utilizando dados 
 
 ```plaintext
 projeto-cashback-python/
-│── Cashback.ipynb # Notebook principal com toda a automação
-│── Cashback.xlsx # Arquivo com regras de cashback
-│── Clientes e Cashback.xlsx # Arquivo gerado apos automação
-│── README.md # Este arquivo
+│
+├── data/
+│   └── rules/
+│       └── Regra_Cashback.xlsx
+│
+├── notebooks/
+│   └── 01_automacao_cashback.ipynb
+│
+├── outputs/
+│   └── Clientes_e_Cashback.xlsx
+│
+└── README.md
 ```
 
 ## 📊 Exemplo de regra no Excel  
